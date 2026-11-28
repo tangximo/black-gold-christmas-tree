@@ -1,0 +1,29 @@
+Modified from electronicminer/gesture-Christmas_tree-3d_with_photo
+https://github.com/electronicminer/gesture-Christmas_tree-3d_with_photo
+Original author: wp / electronicminer, 2025-12-08
+
+License: MIT (see LICENSE file). Upstream copyright notice retained.
+
+Modifications in this copy:
+- Replaced all UI labels and status messages with Chinese.
+- Removed third-party visitor analytics, remote font loading and other remote dependencies.
+- Replaced sample images with locally generated placeholder illustrations (24 files) and changed
+  the preload mechanism to a numbered file scan.
+- Vendored Three.js r160 (three.module.js + the required jsm addons), MediaPipe Tasks Vision
+  (vision_bundle.mjs, wasm files) and the hand landmark model (hand_landmarker.task) locally, so
+  the page works offline and without overseas CDNs.
+- Added an in-page settings panel: particle count, tree height, tree radius, particle size,
+  rotation speed, glow color, title and subtitle, applied live.
+- Reworked the intro animation: a 15s shot where the camera spirals up 3.2 turns following a
+  golden spiral ribbon; particles start as 42%-scale dim dots and light up section by section
+  behind the ribbon's leading edge; the shot ends with a dolly-out to the full-tree framing.
+- Reworked photo selection: the chosen photo flies to a fixed point in front of the camera and
+  scales up, while the tree and the other photos stay in place (no scattered tree, no thumbnail
+  strip). The page title fades out while a photo is focused.
+- Added pinch-to-select gesture (thumb-index distance, latched), fist = assemble tree,
+  open palm = scatter.
+- Added a synthesized looping Christmas melody built with Web Audio (no audio files), with a
+  toggle button and auto-start on first user interaction.
+- Added touch support: drag to rotate, double tap to scatter, full-screen responsive layout, and
+  a desktop camera distance that always frames the whole tree.
+- Added the `skill/` package and `PROMPT.md` for reproducing this page with AI assistants.
